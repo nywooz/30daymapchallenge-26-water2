@@ -1,0 +1,6 @@
+{
+  "name": "Meridian MDA — Maritime Domain Awareness Visualisation Workbench",
+  "description": "Interactive 2D/3D geospatial and temporal maritime surveillance prototype exploring vessel tracks, spatial clustering, sensor coverage volumes, and adaptive investigation lenses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,87 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+@custom-variant dark (&:where(.dark, .dark *));
+
+.osm-dark-nautical canvas.maplibregl-canvas {
+  filter: invert(0.93) hue-rotate(190deg) saturate(0.52) brightness(0.84) contrast(1.14);
+}
+
+.maplibregl-ctrl-attrib {
+  background: rgba(7, 11, 20, 0.78) !important;
+  color: #94a3b8 !important;
+  font-size: 10px !important;
+  padding: 1px 6px !important;
+}
+.maplibregl-ctrl-attrib a {
+  color: #67e8f9 !important;
+}
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    background-color: #070b14;
+    color: #e2e8f0;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom hairline scrollbars for dense investigative sidebars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080e1a;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Range scrubber styling */
+input[type="range"].mda-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+input[type="range"].mda-slider::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 2px;
+  background: #1e293b;
+}
+input[type="range"].mda-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 14px;
+  width: 14px;
+  border-radius: 50%;
+  background: #22d3ee;
+  border: 2px solid #070b14;
+  margin-top: -5px;
+  box-shadow: 0 0 0 1px rgba(34, 211, 238, 0.45);
+  transition: transform 0.12s ease;
+}
+input[type="range"].mda-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
